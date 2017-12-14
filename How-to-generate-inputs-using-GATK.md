@@ -12,8 +12,11 @@ the following parameters:
 
 –downsample to coverage = 10000
 
-DeTiN is effective for other callers, however, MuTect presents several advantages over other callers for use with deTiN. First, MuTect emits every candidate somatic site which meets the tumor log odds threshold. This is a key feature since deTiN is only able to rescue and measure TiN from sites which are available in the input files. Second, MuTect explicitly reports which filters were used to reject a candidate variant. This allows deTiN to consider as candidate somatic mutations sites which were filtered due to evidence in the normal rather than mapping quality or other artifact modes. To generate the heterozygous allele counts and segmented allelic copy data we used GATK4. For a
-complete guide to running GATK4CNV see these documents: (How to) Call somatic copy number variants
-using GATK4 CNV, Overview of GetBayesianHetCoverage for heterozygous SNP calling and, Description
+DeTiN is effective for other callers, however, MuTect presents several advantages over other callers for use with deTiN. First, MuTect emits every candidate somatic site which meets the tumor log odds threshold. This is a key feature since deTiN is only able to rescue and measure TiN from sites which are available in the input files. Second, MuTect explicitly reports which filters were used to reject a candidate variant. This allows deTiN to consider as candidate somatic mutations sites which were filtered due to evidence in the normal rather than mapping quality or other artifact modes.
+
+# Allelic Copy Number data
+
+To generate the heterozygous allele counts and segmented allelic copy data we used GATK4. For a
+complete guide to running GATK4CNV see these documents: [(How to) Call somatic copy number variants using GATK4 CNV](https://gatkforums.broadinstitute.org/gatk/discussion/9143/how-to-call-somatic-copy-number-variants-using-gatk4-cnv), [Overview of GetBayesianHetCoverage for heterozygous SNP calling](https://gatkforums.broadinstitute.org/gatk/discussion/7719/overview-of-getbayesianhetcoverage-for-heterozygous-snp-calling)and, [Description and examples of the steps in the ACNV case workflow](https://gatkforums.broadinstitute.org/gatk/discussion/7387/description-and-examples-of-the-steps-in-the-acnv-case-workflow)
 and examples of the steps in the ACNV case workflow. These modules are available for download and use
 in Firecloud (upon request). We used the following parameter settings:
