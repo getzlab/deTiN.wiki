@@ -20,3 +20,21 @@ To generate the heterozygous allele counts and segmented allelic copy data we us
 complete guide to running GATK4CNV see these documents: [(How to) Call somatic copy number variants using GATK4 CNV](https://gatkforums.broadinstitute.org/gatk/discussion/9143/how-to-call-somatic-copy-number-variants-using-gatk4-cnv), [Overview of GetBayesianHetCoverage for heterozygous SNP calling](https://gatkforums.broadinstitute.org/gatk/discussion/7719/overview-of-getbayesianhetcoverage-for-heterozygous-snp-calling)and, [Description and examples of the steps in the ACNV case workflow](https://gatkforums.broadinstitute.org/gatk/discussion/7387/description-and-examples-of-the-steps-in-the-acnv-case-workflow)
 and examples of the steps in the ACNV case workflow. These modules are available for download and use
 in Firecloud (upon request). We used the following parameter settings:
+
+GetBayesianHetCoverage
+–readDepthThreshold = 15, –minimumMappingQuality = 30, –minimumBaseQuality = 20, –hetCallingStringency
+= 30, –minimumAbnormalFraction = 0.8, –maximumAbnormalFraction = 0.9, –maximumCopyNumber =
+2, –quadratureOrder = 200, –errorAdjustmentFactor = 1
+
+PadTargets
+–padding = 250
+
+PerformSegmentation
+–alpha = 0.01, –eta = 0.05 , –kmax = 25 , –minWidth = 2 , –nmin = 200 , –nperm = 10000 , –trim = 0.025 ,
+–undoPrune = 0.05 , –undoSD = 3 , –undoSplits = NONE , –pmethod = HYBRID
+
+AllelicCNV
+–smallSegmentThreshold = 3, –numSamplesCopyRatio = 100, –numBurnInCopyRatio = 50, –numSamplesAlleleFraction
+= 200, –numBurnInAlleleFraction = 100, –intervalThresholdCopyRatio = 2, –intervalThresholdAlleleFraction
+= 2, –maxNumIterationsSimSeg = 25, –maxNumIterationsSNPSeg = 25, –useAllCopyRatioSegments =
+false
