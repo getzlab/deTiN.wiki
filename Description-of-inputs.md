@@ -12,7 +12,28 @@
 
 # SNP statistics file:
 ### Required fields: 
-**position**: 
+**position**: genomic position of germline variant. 
+
+**Chromosome**: chromosome of germline variant. 
+
+**ref_count**: reference allele count for germline variant. 
+
+**alt_count**: alternate allele count for germline variant. 
 
 # Mutation statistics file:
 ### Required fields: 
+**contig**: chromosome of candidate variant. 
+
+**position**: genomic position of candidate variant. 
+
+**n_alt_count**: alternate allele count in the normal sample. 
+
+**n_ref_count**: reference allele count in the normal sample.
+
+**t_alt_count**: alternate allele count in the tumor sample.
+
+**t_ref_count**: reference allele count in the tumor sample. 
+
+**failure_reasons**: reason for rejecting the variant (blank for kept sites). Sites which are just rejected for evidence in the normal should be rejected with the failure reason 'alt_allele_in_normal'. 
+
+**judgement**: REJECT for rejected sites and KEEP for kept sites. 
