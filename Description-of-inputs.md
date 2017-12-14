@@ -10,5 +10,9 @@
 
 **tau**: Two centered segment copy ratio data. Copy ratio is the relative amount of DNA in the tumor sample at the segment compared to normal (or a panel of normals). We use this ratio plus 2. 
 
+# SNP statistics file:
+### Required fields: 
+**position**: 
+
 # Mutation statistics file:
 ### Required fields: 
