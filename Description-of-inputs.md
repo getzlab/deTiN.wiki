@@ -1,4 +1,12 @@
 # aSCNA segmentation file:
+This is a tab delimited allelic copy number segmentation file. 
+
+| Chromosome  | Start | End | f | tau |
+| ------------- | ------------- |
+| 1 | 12191  | 6524781 | 0.5 | 2.20 | 
+| 1 | 6579504  | 53323421 | 0.196 | 3.08 |
+
+
 ### Required fields: 
 **Start**: Genome basepair of start of copy number segment. 
 
