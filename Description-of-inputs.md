@@ -40,12 +40,16 @@ Tab delimited file with reporting the allele counts for inherited variants. DeTi
 
 # Mutation statistics file:
 Tab delimited file with reporting the allele counts and quality of candidate somatic variants. 
+
+
 | Chromosome  | position | n_alt_count | n_ref_count | t_alt_count | t_ref_count | failure_reasons | judgement | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
+| ----------- | -------- | ----------- | ----------- | ----------- | ----------- | --------------- |---------- |
 | 1 | 762273  | 3 | 50 | 45 | 61 | alt_allele_in_normal | REJECT |
 | 1 | 808631  | 0 | 17 | 30 | 80 |  | KEEP | 
 
+
 ### Required fields: 
+
 **contig**: chromosome of candidate variant. 
 
 **position**: genomic position of candidate variant. 
