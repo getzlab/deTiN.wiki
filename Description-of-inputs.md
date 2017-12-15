@@ -1,5 +1,5 @@
 # aSCNA segmentation file:
-This is a tab delimited allelic copy number segmentation file. 
+Tab delimited allelic copy number segmentation file: 
 
 | Chromosome  | Start | End | f | tau |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -19,10 +19,20 @@ This is a tab delimited allelic copy number segmentation file.
 **tau**: Two centered segment copy ratio data. Copy ratio is the relative amount of DNA in the tumor sample at the segment compared to normal (or a panel of normals). We use this ratio plus 2. 
 
 # SNP statistics file:
+
+Tab delimited file with reporting the allele counts for inherited variants: 
+
+| Chromosome  | position | ref_count | alt_count |
+| ------------- | ------------- | ------------- | ------------- | 
+| 1 | 762273  | 164 | 41 | 
+| 1 | 808631  | 23 | 17 |
+
+
 ### Required fields: 
-**position**: genomic position of germline variant. 
 
 **Chromosome**: chromosome of germline variant. 
+
+**position**: genomic position of germline variant. 
 
 **ref_count**: reference allele count for germline variant. 
 
