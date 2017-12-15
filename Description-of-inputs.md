@@ -20,7 +20,7 @@ Tab delimited allelic copy number segmentation file:
 
 # SNP statistics file:
 
-Tab delimited file with reporting the allele counts for inherited variants: 
+Tab delimited file with reporting the allele counts for inherited variants. DeTiN expects two of these files one with read counts from the normal sample and the other from the tumor sample: 
 
 | Chromosome  | position | ref_count | alt_count |
 | ------------- | ------------- | ------------- | ------------- | 
