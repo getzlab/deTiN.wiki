@@ -38,3 +38,7 @@ AllelicCNV
 = 200, –numBurnInAlleleFraction = 100, –intervalThresholdCopyRatio = 2, –intervalThresholdAlleleFraction
 = 2, –maxNumIterationsSimSeg = 25, –maxNumIterationsSNPSeg = 25, –useAllCopyRatioSegments =
 false
+
+# Generate population site pickle file
+
+Call the deTiN function deTiN_utilities.build_exac_pickle(vcf) with your vcf file. 
