@@ -1,1 +1,1 @@
-Taylor-Weiner, A., Stewart, C., et al. DeTiN : Overcoming Tumor in Normal Contamination. 2017 (in submission) 
+Taylor-Weiner, A. et al. DeTiN: overcoming tumor-in-normal contamination. Nat. Methods 15, 531–534 (2018).
