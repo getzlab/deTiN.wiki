@@ -18,3 +18,20 @@ indels: Indels output by deTiN. (See description of columns below)
 SSNVs: Somatic single nucleotide variants output but deTiN. (See description of columns below)
 
 # Output Columns:
+
+## aSCNAs:
+f_detin : deTiN's recomputed minor allele fraction after filtering. 
+
+f_variance: deTiN's recomputed variance of f_detin. 
+
+aSCNA: boolean indicating if deTiN considers this a somatic event. 
+
+n_snps_above_mu / n_snps_below_mu : Number of germline SNPs below and above the mean allele fraction. 
+
+fishers_p_convergent_seg : probability that the tumor and normal involve copy number changes of different alleles. 
+
+TiN_MAP : estimate of TiN based on this segment. 
+
+TiN_var : variance of the estimate. 
+
+TiN_ci_h / TiN_ci_l : confidence interval on the estimate. 
