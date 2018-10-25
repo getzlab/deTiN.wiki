@@ -39,6 +39,10 @@ Tab delimited file with reporting the allele counts for inherited variants. DeTi
 **alt_count**: alternate allele count for germline variant. 
 
 # Mutation statistics file:
+
+Note that if using Strelka use version v.2.9.7. This version has fixed some of the hard filtering which is problematic in earlier versions. Thanks to MagdalenaZZ for pointing this out. 
+
+ 
 Tab delimited file with reporting the allele counts and quality of candidate somatic variants. 
 
 
